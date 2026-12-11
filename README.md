@@ -12,6 +12,18 @@
 
 Web scraping and browser automation have emerged as essential tools for businesses looking to stay competitive in the digital marketplace. This easy tutorial covers everything you need to get started with Crawlee a tool for web scraping and browser automation.
 
+- [What is Crawlee?](#what-is-crawlee)
+- [The Benefits of Using Crawlee for Web Scraping and Browser Automation](#the-benefits-of-using-crawlee-for-web-scraping-and-browser-automation)
+- [Crawlee Web Scraping Tutorial](#crawlee-web-scraping-tutorial)
+- [Using Headless Browsers With Crawlee](#using-headless-browsers-with-crawlee)
+- [How To Manage Proxies With Crawlee](#how-to-manage-proxies-with-crawlee)
+- [Conclusion](#conclusion)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
 ## What is Crawlee?
 
 Crawlee is a Node.JS package that offers a straightforward and adaptable interface for web scraping and browser automation. Users can retrieve web pages, apply CSS selectors to extract data from them, and navigate the DOM tree to follow links and scrape several sites.
@@ -266,3 +278,54 @@ Make sure to replace the `username` and `password` with your account credentials
 Crawlee is a powerful web scraping and browser automation solution with a unified interface for HTTP and headless browser crawling. It supports pluggable storage, headless browsing, automatic scaling, integrated proxy rotation and session management, customized lifecycles, and much more.
 
 Crawlee is an effective solution for developers and data analysts who want to automate browser actions and retrieve and extract data effectively.
+
+## Practical use cases
+
+| Use case | What it shows |
+| --- | --- |
+| HTTP crawling | Cheerio-based crawling for pages whose content is in the first response |
+| Headless browser crawling | Playwright and Puppeteer crawlers for pages that need JavaScript to run |
+| Queue-driven crawls | A persistent request queue, so a crawl can be stopped and resumed without losing its place |
+| Proxy rotation | A proxy configuration applied across the crawl, with session management handled by Crawlee |
+| Structured output | Pluggable storage for tabular data and files, rather than writing your own writer |
+| Dockerised deployment | The included Dockerfiles, which is how a crawl moves from a laptop to a server |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=crawlee-web-scraping-tutorial&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Is Crawlee only for Node.js?
+
+The library in this tutorial is the Node.js one, written in TypeScript. There is also a Python port; the concepts — crawler classes, the request queue, pluggable storage — carry over, but the API in the examples below is the Node.js API.
+
+### When should I use a headless browser crawler instead of HTTP?
+
+When the data is not in the first response. `CheerioCrawler` is much faster and cheaper, so start there; move to `PlaywrightCrawler` or `PuppeteerCrawler` only when the page assembles its content client-side. The section on headless browsers below shows both.
+
+### How does Crawlee handle proxies?
+
+Through a `ProxyConfiguration` object passed to the crawler, which rotates across the addresses you give it and ties sessions to IPs. The proxy section below uses Oxylabs endpoints as the example.
+
+### Do I still need a proxy if I use a headless browser?
+
+They solve different problems. A headless browser runs the page's JavaScript; a proxy decides where the request comes from. Collection at any volume usually needs both, which is why the two sections below combine.
+
+## Learn more
+
+- [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=crawlee-web-scraping-tutorial&groupid=877) — managed collection when you would rather not run the crawler yourself, and its [documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=crawlee-web-scraping-tutorial&groupid=877)
+- [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=crawlee-web-scraping-tutorial&groupid=877) — the proxy product used in the proxy section
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=crawlee-web-scraping-tutorial&groupid=877)
+- [Web scraping tutorials](https://github.com/oxylabs/web-scraping-tutorials) — the full index of Oxylabs guides
+- [Oxylabs documentation](https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=crawlee-web-scraping-tutorial&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=crawlee-web-scraping-tutorial&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
